@@ -78,8 +78,7 @@ python weather_gui.py
 ---
 
 ## 📷 Screenshot
-
-_Add a screenshot of your application here after uploading to GitHub._
+<img width="525" height="490" alt="image" src="https://github.com/user-attachments/assets/ff9ddca4-6d92-408b-8a6e-debef277d192" />
 
 ---
 
